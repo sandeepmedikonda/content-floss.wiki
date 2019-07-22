@@ -9,7 +9,7 @@ At Uni, journalism was what I was aiming to get into. I revamped the student jou
 ## What's your educational background?
 I earned my undergraduate degree in English at Madras Christian College in Chennai. MCC shaped my literature but more importantly, shaped my outlook on life.
 
-I also completed my masters in Technical Communication from the University of Portsmouth, UK. I bet you wouldn't meet many technical writers who have an academic degree in the same field, we'll I'm one of that rare specimen. I should also mention that the subjects included managing documentation projects, technical discourse, electronic publishing, project management, communicating with different audiences, multimedia communication, and human computer interaction design.
+I also completed my masters in Technical Communication from the University of Portsmouth, UK. I bet you wouldn't meet many technical writers who have an academic degree in the same field, well I'm one of that rare specimen. I should also mention that the subjects included managing documentation projects, technical discourse, electronic publishing, project management, communicating with different audiences, multimedia communication, and human computer interaction design.
 
 ## What do you do away from technical writing?
 <content>
